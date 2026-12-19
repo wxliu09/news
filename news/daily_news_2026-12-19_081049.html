@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>每日情報儀表板 — 2026/12/19</title>
+  <link rel="stylesheet" href="../assets/dashboard.css">
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="header-top">
+      <div>
+        <div class="header-title">📰 每日情報儀表板</div>
+        <div class="header-subtitle">2026年12月19日（星期六）· 蒐集範圍：12/18（五）00:00 – 12/19（六）08:10</div>
+      </div>
+      <div class="header-actions">
+        <div class="search-wrap">
+          <input type="text" id="searchInput" placeholder="搜尋關鍵字（按 / 快速聚焦）">
+          <button class="clear-btn" id="searchClear" title="清除">✕</button>
+        </div>
+        <button class="icon-btn" id="themeToggle"   title="切換主題">🌙</button>
+        <button class="icon-btn" id="compactToggle" title="緊湊模式">📏</button>
+        <button class="icon-btn" id="fontToggle"    title="放大字體">🔠</button>
+        <button class="icon-btn" id="printBtn"      title="列印 / 匯出 PDF">🖨️</button>
+      </div>
+    </div>
+
+    <nav class="tab-bar">
+      <button class="tab-btn active" data-tab="intl">🌍 國際新聞<span class="tab-badge">0</span></button>
+      <button class="tab-btn"        data-tab="tw">🇹🇼 台灣新聞<span class="tab-badge">0</span></button>
+      <button class="tab-btn"        data-tab="ai">🤖 AI 資訊<span class="tab-badge">0</span></button>
+      <button class="tab-btn"        data-tab="stock">📈 股票市場<span class="tab-badge">0</span></button>
+      <button class="tab-btn"        data-tab="weather">🌤️ 天氣預報<span class="tab-badge">0</span></button>
+      <button class="tab-btn"        data-tab="game">🎮 遊戲情報<span class="tab-badge">0</span></button>
+      <button class="tab-btn"        data-tab="anime">📺 日本動漫<span class="tab-badge">0</span></button>
+      <button class="tab-btn"        data-tab="fav">⭐ 我的收藏<span class="tab-badge">0</span></button>
+    </nav>
+
+    <div class="stats-bar">
+      <span class="stat-item">總計 <strong id="statTotal">0</strong> 則</span>
+      <span class="stat-item">顯示中 <strong id="statVisible">0</strong> 則</span>
+      <span class="stat-item">收藏 <strong id="statFav">0</strong> 則</span>
+      <span class="stat-item">最後更新 <strong id="statUpdated">—</strong></span>
+    </div>
+  </div>
+</header>
+
+<main class="content">
+
+  <!-- ========== 國際新聞 ========== -->
+  <section class="tab-panel active" id="tab-intl">
+    <div class="cards-grid">
+      <div class="card">
+        <span class="card-tag">天災</span>
+        <h3 class="card-title">日本北海道外海規模7.2地震　最大震度5強</h3>
+        <p class="card-summary">日本時間18日晚間約9時55分，北海道東方外海發生規模7.2地震，震源深度約40公里。別海町觀測到最大震度5強，氣象廳表示沿岸可能有些微海面變動，無須擔心海嘯災害，並呼籲未來1週保持警戒。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/18 21:14</span>
+          <div class="card-sources"><a href="https://www.cna.com.tw/news/aopl/202612180328.aspx" target="_blank">中央社</a><a href="https://www.cna.com.tw/news/aopl/202612180347.aspx" target="_blank">中央社（日本呼籲1週警戒）</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag">戰爭衝突</span>
+        <h3 class="card-title">以色列新總理艾森科特：以軍將續留加薩</h3>
+        <p class="card-summary">自12月10日接替內唐亞胡上任的以色列新總理艾森科特，18日在加薩邊界地區表示，以軍在可預見的未來將繼續留在加薩。他稱戰事三年後，摧毀哈瑪斯與伊斯蘭聖戰組織軍事及治理能力的目標仍未達成。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/18 21:28</span>
+          <div class="card-sources"><a href="https://www.cna.com.tw/news/aopl/202612180331.aspx" target="_blank">中央社（引述法新社）</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag">美國外交軍事</span>
+        <h3 class="card-title">CNN：美國高層正為可能對古巴軍事行動進行規劃</h3>
+        <p class="card-summary">CNN引述3名現任及1名前任官員報導，美國正就可能對古巴採取的軍事行動進行高層級規劃，但目標與時間仍不明確。規劃目前主要依賴特種作戰部隊，五角大廈拒絕對假設情況置評。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/18 19:35</span>
+          <div class="card-sources"><a href="https://www.cna.com.tw/news/aopl/202612180306.aspx" target="_blank">中央社（引述CNN）</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag">科技管制</span>
+        <h3 class="card-title">輝達晶片走私風波擴大　Megaspeed印尼分支遭美列黑名單</h3>
+        <p class="card-summary">美國商務部將47個實體列入出口管制實體清單，包括Megaspeed的印尼子公司與3家中國企業。Megaspeed被指採購數十億美元輝達晶片並涉嫌走私至中國。商務部並公布新規，阻止中國客戶遠端使用東南亞資料中心的美國AI晶片。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/19 04:10</span>
+          <div class="card-sources"><a href="https://www.cna.com.tw/news/aopl/202612190006.aspx" target="_blank">中央社</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag">中東局勢</span>
+        <h3 class="card-title">伊朗在荷莫茲海峽單日攻擊至少8艘油輪</h3>
+        <p class="card-summary">據海事安全消息人士，伊朗單日至少襲擊8艘油輪，為2月開戰以來單日最高。伊朗革命衛隊則稱有4艘油輪觸及水雷爆炸。一艘載有15名印度船員的新加坡籍油輪遭擊中，人員均安。各來源數字不一。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/18</span>
+          <div class="card-sources"><a href="https://japantimes.co.jp/news/2026/12/18/world/iran-eight-tankers-one-day" target="_blank">日本時報（路透供稿）</a><a href="https://business-standard.com/amp/world-news/tanker-with-15-indian-seafarers-targeted-in-hormuz-attack-all-safe-126121800454_1.html" target="_blank">Business Standard</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag">美國政治</span>
+        <h3 class="card-title">彭博：盧比歐傾向不參選2028總統</h3>
+        <p class="card-summary">彭博報導，國務卿盧比歐傾向不參加2028年總統選舉，考量因素包括川普的聲望以及與副總統范斯的交情。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/18 23:41</span>
+          <div class="card-sources"><a href="https://www.cna.com.tw/news/aopl/202612183012.aspx" target="_blank">中央社（引述彭博）</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag">美國外交</span>
+        <h3 class="card-title">川普稱與金正恩關係良好　預計明年會面</h3>
+        <p class="card-summary">川普表示與北韓領導人金正恩關係良好，預計明年會面。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/19 06:09</span>
+          <div class="card-sources"><a href="https://www.cna.com.tw/news/aopl/202612190008.aspx" target="_blank">中央社</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag">美國國會</span>
+        <h3 class="card-title">美參院通過跨黨派農業法案　食品補助改革延後2年</h3>
+        <p class="card-summary">美國參議院壓倒性通過為期5年的跨黨派農業法案，並將食品補助（營養援助）改革延後2年實施。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/19 02:34</span>
+          <div class="card-sources"><a href="https://www.cna.com.tw/news/aopl/202612190004.aspx" target="_blank">中央社</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag">企業產業</span>
+        <h3 class="card-title">高通證實全球裁員　反映手機晶片業績不佳</h3>
+        <p class="card-summary">高通證實正在全球範圍裁員，反映手機晶片業務表現疲弱所受衝擊。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/18 21:34</span>
+          <div class="card-sources"><a href="https://www.cna.com.tw/news/aopl/202612180332.aspx" target="_blank">中央社</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag">天災</span>
+        <h3 class="card-title">秘魯安地斯山區土石流　至少19死13人失蹤</h3>
+        <p class="card-summary">秘魯安地斯山區發生土石流，至少19人死亡、13人失蹤。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/18 18:10</span>
+          <div class="card-sources"><a href="https://www.cna.com.tw/news/aopl/202612180279.aspx" target="_blank">中央社</a></div>
+        </div>
+      </div>
+          </div>
+        </div>
+      </div>
+      <!-- 更多卡片依上方結構新增 -->
+    </div>
+  </section>
+
+  <!-- ========== 台灣新聞 ========== -->
+  <section class="tab-panel" id="tab-tw">
+    <div class="cards-grid">
+      <div class="card">
+        <span class="card-tag">財經</span>
+        <h3 class="card-title">台股18日收漲170點、成交逾1兆元</h3>
+        <p class="card-summary">加權指數18日收在38,437.38點，上漲170.15點、漲幅0.44%。盤中一度大漲逾千點（最高39,409.04點），尾盤漲幅大幅收斂，記憶體與PCB相關股遭賣壓。台積電漲35元收2125元，櫃買指數跌1.14%收300.16點，外資買超逾207億元。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/18</span>
+          <div class="card-sources"><a href="https://finance.ettoday.net/news/3291047" target="_blank">ETtoday</a><a href="https://www.cna.com.tw/news/afe/202612180287.aspx" target="_blank">中央社（外資買超）</a><a href="https://www.cna.com.tw/news/afe/202612180276.aspx" target="_blank">中央社（本週上漲1622點）</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag">政治</span>
+        <h3 class="card-title">立院通過普發現金1萬先行動支案　賴總統：行政團隊做好準備</h3>
+        <p class="card-summary">立法院18日通過總預算中普發現金1萬元先予動支案，民眾黨團投反對、民進黨團全數棄權。行政院表示將全力配合，目標農曆年前領取。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/18 17:51</span>
+          <div class="card-sources"><a href="https://www.cna.com.tw/news/aipl/202612180272.aspx" target="_blank">中央社</a><a href="https://www.cna.com.tw/news/aipl/202612180247.aspx" target="_blank">中央社（立院表決）</a><a href="https://www.cna.com.tw/news/aipl/202612180290.aspx" target="_blank">中央社（政院回應）</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag">財經</span>
+        <h3 class="card-title">央行升息　國銀存款利率12月21日起調整</h3>
+        <p class="card-summary">中央銀行18日宣布升息（Focus Taiwan報導升幅為12.5個基點，並放寬房市管制），國銀存款利率將自12月21日起調整。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/18 19:22</span>
+          <div class="card-sources"><a href="https://www.cna.com.tw/news/afe/202612180298.aspx" target="_blank">中央社</a><a href="https://focustaiwan.tw/society/202612180002" target="_blank">Focus Taiwan</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag">社會</span>
+        <h3 class="card-title">宜蘭蘇澳軍港待修軍艦火警　上士殉職</h3>
+        <p class="card-summary">宜蘭蘇澳軍港一艘待修軍艦18日發生火警，1人命危送醫，後確認上士殉職。賴總統要求查明原因並檢討工安。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/18 20:14</span>
+          <div class="card-sources"><a href="https://www.cna.com.tw/news/aipl/202612180313.aspx" target="_blank">中央社</a><a href="https://www.cna.com.tw/news/asoc/202612180296.aspx" target="_blank">中央社（火警）</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag">政治</span>
+        <h3 class="card-title">黃國昌：民眾黨總統人選擬3月出爐　蔣萬安證實見鄭麗文</h3>
+        <p class="card-summary">黃國昌表示民眾黨總統人選規劃3月出爐，時程未與國民黨串通。台北市長蔣萬安證實與國民黨主席鄭麗文會面，並提出3項建議。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/18 21:26</span>
+          <div class="card-sources"><a href="https://www.cna.com.tw/news/aipl/202612180329.aspx" target="_blank">中央社（黃國昌）</a><a href="https://www.cna.com.tw/news/aipl/202612180309.aspx" target="_blank">中央社（蔣萬安）</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag">社會</span>
+        <h3 class="card-title">苗縣議員楊恭林涉賄選遭羈押；核二廠前廠長曾文煌涉貪判7年</h3>
+        <p class="card-summary">剛完成6連霸的苗栗縣議員楊恭林涉賄選，18日遭羈押。另核二廠前廠長曾文煌涉貪遭判7年，另涉4罪再判刑。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/18 21:10</span>
+          <div class="card-sources"><a href="https://www.cna.com.tw/news/aloc/202612180327.aspx" target="_blank">中央社（楊恭林）</a><a href="https://www.cna.com.tw/news/asoc/202612180325.aspx" target="_blank">中央社（曾文煌）</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag">氣象</span>
+        <h3 class="card-title">冷氣團明晚南下　21日入夜至22日清晨低溫探11度</h3>
+        <p class="card-summary">氣象署指出冷氣團19日晚間起南下，21日入夜至22日清晨低溫可探11度；中央社另有標題指20日起苗栗以北低溫可探8度以下。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/18 17:50</span>
+          <div class="card-sources"><a href="https://www.cna.com.tw/news/ahel/202612180270.aspx" target="_blank">中央社</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag">社會</span>
+        <h3 class="card-title">台南殺警案二審改判無期　高分檢將上訴</h3>
+        <p class="card-summary">台南明德外役監逃犯林信吾2022年殺警奪槍致2警殉職，一審判死、二審改判無期徒刑。台南高分檢表示高度遺憾，收到判決書後將上訴。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/18</span>
+          <div class="card-sources"><a href="https://www.storm.mg/article/11192263" target="_blank">風傳媒</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== AI 資訊 ========== -->
+  <section class="tab-panel" id="tab-ai">
+
+    <!-- AI 頁籤內部子頁籤列 -->
+    <div class="inner-tab-bar">
+      <button class="inner-tab-btn active" data-inner-tab="ai-general">🤖 AI 產業動態<span class="inner-tab-badge">0</span></button>
+      <button class="inner-tab-btn"        data-inner-tab="ai-claude">🟣 Anthropic Claude<span class="inner-tab-badge">0</span></button>
+    </div>
+
+    <!-- 子頁面：AI 產業動態（一般 AI 新聞） -->
+    <div class="inner-tab-panel active" id="inner-tab-ai-general">
+      <div class="cards-grid">
+      <div class="card">
+        <span class="card-tag">產品更新</span>
+        <h3 class="card-title">OpenAI 為 ChatGPT 加入即時視訊對話，推出 GPT-Live-1.2 語音模型</h3>
+        <p class="card-summary">OpenAI 發布更新的語音模型 GPT-Live-1.2，可解讀使用者手機鏡頭或螢幕畫面，成為 ChatGPT 付費用戶的預設語音模式，Free 與 Go 用戶使用較輕量版本，並新增 15 種聲音。開發者也可透過 API 使用，與 Google Gemini Live 直接競爭。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/19 00:00</span>
+          <div class="card-sources"><a href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/" target="_blank">TechCrunch</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag">政策爭議</span>
+        <h3 class="card-title">EFF 呼籲 Google 開放所有人關閉搜尋 AI，並推出移除 AI 摘要的擴充功能</h3>
+        <p class="card-summary">EFF 主張 Google 應讓所有使用者都能關閉搜尋 AI，而非僅限學校。EFF 同時推出免費瀏覽器擴充功能「Just the Links」，可移除 Google 與 Bing 的 AI 摘要，但承認這只是暫時的替代方案。DuckDuckGo 與 Brave Search 已提供關閉 AI 的選項。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/19 06:19</span>
+          <div class="card-sources"><a href="https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/" target="_blank">TechCrunch</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag">產業觀點</span>
+        <h3 class="card-title">a16z 的 Martin Casado：不必擔心 AI 引發資安末日</h3>
+        <p class="card-summary">TechCrunch 刊出對 a16z 的 Martin Casado 的報導，他認為外界不應過度恐懼 AI 帶來的資安浩劫。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/18</span>
+          <div class="card-sources"><a href="https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/" target="_blank">TechCrunch</a></div>
+        </div>
+      </div>
+      </div>
+    </div>
+
+    <!-- 子頁面：Anthropic Claude 專欄 -->
+    <div class="inner-tab-panel" id="inner-tab-ai-claude">
+      <div class="claude-spotlight">
+        <div class="claude-header">
+          <div class="claude-logo">🟣</div>
+          <div class="claude-header-text">
+            <div class="claude-brand">Anthropic Claude</div>
+            <div class="claude-tagline">Claude 系列最新動態 · 模型發布 · 功能更新 · 研究進展 · API 變更</div>
+          </div>
+        </div>
+      </div>
+      <div class="cards-grid">
+      <div class="card">
+        <span class="card-tag">市場觀點</span>
+        <h3 class="card-title">Anthropic 主張放慢 AI 發展，華爾街卻押注加速</h3>
+        <p class="card-summary">摩根大通與富國銀行的分析報告給予 Anthropic「增持」評等，預測 2031 年年營收將超過 1 兆美元，前提是大量算力投入。這與 Anthropic 自身呼籲放緩前沿開發形成對比，報導認為華爾街尚未將放緩風險反映在估值中。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/19 04:48</span>
+          <div class="card-sources"><a href="https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/" target="_blank">TechCrunch</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag">研究計畫</span>
+        <h3 class="card-title">Anthropic 發布 Claude Conjectures，提供最高 1 億美元資助科學家驗證生物學假說</h3>
+        <p class="card-summary">Anthropic 公開 270 項分子生物學的候選發現目錄，由數千個 AI agent 花約兩個月分析公開的基因組與蛋白質結構資料產生。Anthropic 邀請科學家驗證，並提供最高 1 億美元研究資金與 Claude 使用額度。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/18 11:21</span>
+          <div class="card-sources"><a href="https://gigazine.net/gsc_news/en/20261218-anthropic-claude-conjectures/" target="_blank">GIGAZINE</a><a href="https://www.anthropic.com/conjectures" target="_blank">Anthropic</a></div>
+        </div>
+      </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ========== 股票市場 ========== -->
+  <section class="tab-panel" id="tab-stock">
+    <div class="section-title">主要指數</div>
+    <div class="index-grid">
+      <div class="index-card">
+        <div class="index-name">S&amp;P 500</div>
+        <div class="index-value">7,301.33</div>
+        <div class="index-change up">▲ +1.46%</div>
+        <div class="index-date">12/18 收盤</div>
+      </div>
+      <div class="index-card">
+        <div class="index-name">Dow Jones</div>
+        <div class="index-value">49,574.63</div>
+        <div class="index-change up">▲ +1.23%</div>
+        <div class="index-date">12/18 收盤</div>
+      </div>
+      <div class="index-card">
+        <div class="index-name">Nasdaq</div>
+        <div class="index-value">24,888.18</div>
+        <div class="index-change up">▲ +1.92%</div>
+        <div class="index-date">12/18 收盤</div>
+      </div>
+      <div class="index-card">
+        <div class="index-name">台股加權指數</div>
+        <div class="index-value">38,437.38</div>
+        <div class="index-change up">▲ +0.44%</div>
+        <div class="index-date">12/18 收盤</div>
+      </div>
+      <div class="index-card">
+        <div class="index-name">WTI 原油</div>
+        <div class="index-value">$81.25</div>
+        <div class="index-change down">▼ -0.32%</div>
+        <div class="index-date">12/18 收盤</div>
+      </div>
+    </div>
+
+    <div class="section-title">市場要聞</div>
+    <div class="cards-grid">
+      <div class="card">
+        <span class="card-tag">台股</span>
+        <h3 class="card-title">台股盤中飆逾千點、尾盤收斂，收38,437點漲170點</h3>
+        <p class="card-summary">加權指數12月18日開高後一度衝上39,409點，盤中震盪幅度達1,278點，午盤一度翻黑，終場收38,437.38點、上漲170.15點（+0.44%）。成交金額約1.02兆元。台積電收2,125元、上漲35元，撐住指數。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/18</span>
+          <div class="card-sources"><a href="https://udn.com/news/story/7251/9948691" target="_blank">經濟日報</a><a href="https://finance.ettoday.net/news/3291047" target="_blank">ETtoday</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag">台股／記憶體</span>
+        <h3 class="card-title">美光財報後走弱，台股記憶體與PCB材料股重挫</h3>
+        <p class="card-summary">美光財報營收創新高，但股價在財報後下跌，拖累台股記憶體族群。華邦電跌停、南亞科跌近9%，PCB材料股同步走弱。櫃買指數收300.16點、下跌1.14%。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/18</span>
+          <div class="card-sources"><a href="https://uanalyze.com.tw/articles/8722064215" target="_blank">UAnalyze</a><a href="https://www.pocket.tw/school/articles/article-mxsnqvlx/" target="_blank">Pocket</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag">美股</span>
+        <h3 class="card-title">美股三大指數連三紅，S&amp;P 500與那斯達克創2025年4月以來最強三日漲勢</h3>
+        <p class="card-summary">12月18日美股收盤，S&amp;P 500上漲1.46%至7,301.33點，道瓊上漲1.23%至49,574.63點，那斯達克上漲1.92%至24,888.18點。科技股領漲，S&amp;P 500本週累計上漲約3.3%。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/18</span>
+          <div class="card-sources"><a href="https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026" target="_blank">The Company Chronicle</a><a href="https://investrade.com/market-review-december-18-2026/" target="_blank">Investrade</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag">美股／個股</span>
+        <h3 class="card-title">美光財報創新高仍下跌6.22%，博通、思科收高</h3>
+        <p class="card-summary">美光公布創紀錄季度財報且優於預期，但因成長指引趨緩與毛利率疑慮，股價下跌6.22%至806.37美元。思科上漲逾4%並創歷史新高，博通收391.05美元、上漲0.51%。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/18</span>
+          <div class="card-sources"><a href="https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge-despite-record-results/" target="_blank">Motley Fool</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag">美股／衍生品</span>
+        <h3 class="card-title">季度選擇權到期與指數調整同日，名目金額估約7.6兆美元</h3>
+        <p class="card-summary">12月18日為季度選擇權到期日並同步進行指數成分調整，據花旗估計約7.6兆美元名目金額到期，為史上最大規模。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/18</span>
+          <div class="card-sources"><a href="https://investrade.com/market-review-december-18-2026/" target="_blank">Investrade</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag">原油</span>
+        <h3 class="card-title">中東油輪遇襲，WTI週線上漲逾5%</h3>
+        <p class="card-summary">伊朗據報在荷莫茲海峽附近攻擊至少八艘油輪，加上美國原油庫存意外下降，支撐油價。WTI 12月18日收81.25美元、下跌0.32%，本週累計上漲約5.25%。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/18</span>
+          <div class="card-sources"><a href="https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/" target="_blank">EnergyNow</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 天氣預報 ========== -->
+  <section class="tab-panel" id="tab-weather">
+    <div class="weather-section">
+      <div class="weather-city-title">🏙️ 台北市 — 未來 7 天預報</div>
+      <div class="weather-grid">
+        <div class="weather-card">
+          <div class="weather-date">12/19（六）</div>
+          <div class="weather-icon">🌧️</div>
+          <div class="weather-temps"><span class="temp-high">23°</span> / <span class="temp-low">15°</span></div>
+          <div class="weather-rain">🌧 80%</div>
+          <div class="weather-note">陰有短暫陣雨，鋒面通過</div>
+        </div>
+        <div class="weather-card">
+          <div class="weather-date">12/20（日）</div>
+          <div class="weather-icon">🌧️</div>
+          <div class="weather-temps"><span class="temp-high">15°</span> / <span class="temp-low">13°</span></div>
+          <div class="weather-rain">🌧 50%</div>
+          <div class="weather-note">冷氣團報到，轉濕冷（趨勢參考）</div>
+        </div>
+        <div class="weather-card">
+          <div class="weather-date">12/21（一）</div>
+          <div class="weather-icon">☁️</div>
+          <div class="weather-temps"><span class="temp-high">15°</span> / <span class="temp-low">12°</span></div>
+          <div class="weather-rain">🌧 30%</div>
+          <div class="weather-note">最冷時段，晚間至22日清晨低溫約12度</div>
+        </div>
+        <div class="weather-card">
+          <div class="weather-date">12/22（二）</div>
+          <div class="weather-icon">🌤️</div>
+          <div class="weather-temps"><span class="temp-high">21°</span> / <span class="temp-low">15°</span></div>
+          <div class="weather-rain">🌧 10%</div>
+          <div class="weather-note"></div>
+        </div>
+        <div class="weather-card">
+          <div class="weather-date">12/23（三）</div>
+          <div class="weather-icon">⛅</div>
+          <div class="weather-temps"><span class="temp-high">24°</span> / <span class="temp-low">17°</span></div>
+          <div class="weather-rain">🌧 10%</div>
+          <div class="weather-note"></div>
+        </div>
+        <div class="weather-card">
+          <div class="weather-date">12/24（四）</div>
+          <div class="weather-icon">⛅</div>
+          <div class="weather-temps"><span class="temp-high">23°</span> / <span class="temp-low">18°</span></div>
+          <div class="weather-rain">🌧 20%</div>
+          <div class="weather-note">趨勢參考</div>
+        </div>
+        <div class="weather-card">
+          <div class="weather-date">12/25（五）</div>
+          <div class="weather-icon">🌦️</div>
+          <div class="weather-temps"><span class="temp-high">20°</span> / <span class="temp-low">17°</span></div>
+          <div class="weather-rain">🌧 50%</div>
+          <div class="weather-note">東北季風再南下（趨勢參考）</div>
+        </div>
+      </div>
+    </div>
+    <div class="weather-section">
+      <div class="weather-city-title">🏝️ 連江縣（馬祖）— 未來 7 天預報</div>
+      <div class="weather-grid">
+        <div class="weather-card">
+          <div class="weather-date">12/19（六）</div>
+          <div class="weather-icon">🌧️</div>
+          <div class="weather-temps"><span class="temp-high">15°</span> / <span class="temp-low">11°</span></div>
+          <div class="weather-rain">🌧 70%</div>
+          <div class="weather-note">偏北風 6 級，陣風更強</div>
+        </div>
+        <div class="weather-card">
+          <div class="weather-date">12/20（日）</div>
+          <div class="weather-icon">☁️</div>
+          <div class="weather-temps"><span class="temp-high">11°</span> / <span class="temp-low">9°</span></div>
+          <div class="weather-rain">🌧 40%</div>
+          <div class="weather-note">偏北風 6 級以上（趨勢參考）</div>
+        </div>
+        <div class="weather-card">
+          <div class="weather-date">12/21（一）</div>
+          <div class="weather-icon">🌥️</div>
+          <div class="weather-temps"><span class="temp-high">10°</span> / <span class="temp-low">9°</span></div>
+          <div class="weather-rain">🌧 20%</div>
+          <div class="weather-note">偏北風 6 級，全週最冷</div>
+        </div>
+        <div class="weather-card">
+          <div class="weather-date">12/22（二）</div>
+          <div class="weather-icon">🌤️</div>
+          <div class="weather-temps"><span class="temp-high">13°</span> / <span class="temp-low">10°</span></div>
+          <div class="weather-rain">🌧 10%</div>
+          <div class="weather-note">偏北風 5 級（趨勢參考）</div>
+        </div>
+        <div class="weather-card">
+          <div class="weather-date">12/23（三）</div>
+          <div class="weather-icon">🌤️</div>
+          <div class="weather-temps"><span class="temp-high">16°</span> / <span class="temp-low">14°</span></div>
+          <div class="weather-rain">🌧 10%</div>
+          <div class="weather-note">偏北風 4-5 級（趨勢參考）</div>
+        </div>
+        <div class="weather-card">
+          <div class="weather-date">12/24（四）</div>
+          <div class="weather-icon">🌤️</div>
+          <div class="weather-temps"><span class="temp-high">15°</span> / <span class="temp-low">14°</span></div>
+          <div class="weather-rain">🌧 20%</div>
+          <div class="weather-note">東北風 5 級（趨勢參考）</div>
+        </div>
+        <div class="weather-card">
+          <div class="weather-date">12/25（五）</div>
+          <div class="weather-icon">☁️</div>
+          <div class="weather-temps"><span class="temp-high">15°</span> / <span class="temp-low">13°</span></div>
+          <div class="weather-rain">🌧 40%</div>
+          <div class="weather-note">東北風 6 級（趨勢參考）</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="weather-disclaimer">
+      ⚠️ 天氣預報為趨勢性資訊，精確數值請以
+      <a href="https://www.cwa.gov.tw" target="_blank">中央氣象署官網</a> 為準。
+    </div>
+  </section>
+
+  <!-- ========== 遊戲情報 ========== -->
+  <section class="tab-panel" id="tab-game">
+    <div class="cards-grid">
+      <div class="card">
+        <span class="card-tag">大作續集</span>
+        <h3 class="card-title">IO Interactive 確認開發《007 First Light》續作</h3>
+        <p class="card-summary">IO Interactive 與 Amazon MGM Studios 宣布正在開發續作，將擴充角色、動作場面、道具與玩法。前作截至 12 月 15 日銷量突破 500 萬套。Switch 2 版預定 2027 年 3 月 18 日發售。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/18 22:15</span>
+          <div class="card-sources"><a href="https://www.gematsu.com/2026/12/007-first-light-sequel-in-development" target="_blank">Gematsu</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag">任天堂</span>
+        <h3 class="card-title">《薩爾達傳說》真人電影 Direct 將於 12 月 22 日播出</h3>
+        <p class="card-summary">任天堂宣布《薩爾達傳說》真人電影 Direct 將於 12 月 22 日 23:00（日本時間）播出，為真人電影世界觀的首度完整介紹，不含遊戲資訊。電影預定 2027 年 4 月 30 日上映。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/18 22:07</span>
+          <div class="card-sources"><a href="https://www.gematsu.com/2026/12/the-legend-of-zelda-movie-direct-set-for-december-22" target="_blank">Gematsu</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag">銷量</span>
+        <h3 class="card-title">《女神異聞錄3 Reload》出貨與數位銷量突破 400 萬套</h3>
+        <p class="card-summary">ATLUS 宣布本作全球出貨量加數位銷售量已突破 400 萬套，距上次報導的 300 萬套約半年。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/18 13:50</span>
+          <div class="card-sources"><a href="https://www.gematsu.com/2026/12/persona-3-reload-shipments-and-digital-sales-top-four-million" target="_blank">Gematsu</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag">新作情報</span>
+        <h3 class="card-title">《浪漫沙加3 Destinies United》公開更多同伴、四魔貴族與戰爭模式</h3>
+        <p class="card-summary">Square Enix 公開同伴、四名魔貴族與四座深淵之門的迷宮，並介紹以陣型與戰術指揮軍隊的「戰爭模式」。本作預定 2027 年 2 月 4 日登陸多平台。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/18 22:43</span>
+          <div class="card-sources"><a href="https://www.gematsu.com/2026/12/romancing-saga-3-destinies-united-details-more-traveling-companions-the-four-sinistrals-abyss-gates-and-war-mode" target="_blank">Gematsu</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag">發售日</span>
+        <h3 class="card-title">《Rabi x Laby: The Forgotten Story》確定 2027 年 4 月 22 日於日本推出 Switch 2 版</h3>
+        <p class="card-summary">Gematsu 報導該作將於 2027 年 4 月 22 日在日本發售，平台為 Switch 2。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/18 14:28</span>
+          <div class="card-sources"><a href="https://www.gematsu.com/2026/12/rabi-x-laby-the-forgotten-story-launches-april-22-2027-in-japan-for-switch-2" target="_blank">Gematsu</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag">促銷</span>
+        <h3 class="card-title">Steam 冬季特賣開跑，Epic 同步限時免費送《My Time at Sandrock》</h3>
+        <p class="card-summary">萬代南夢宮的 Steam 冬季特賣自 12 月 18 日開始，至 2027 年 1 月 4 日。Epic Games Store 假期特賣也限時免費提供《My Time at Sandrock》。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/18</span>
+          <div class="card-sources"><a href="https://news.para-daily.com/2026/12/18/bandai-steam-winter-sale-1218/" target="_blank">Paradaily</a><a href="https://gamespark.jp/article/2026/12/18/176265.html" target="_blank">Gamespark</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 日本動漫 ========== -->
+  <section class="tab-panel" id="tab-anime">
+    <div class="cards-grid">
+      <div class="card">
+        <span class="card-tag">續作</span>
+        <h3 class="card-title">《藥師少女的獨語》第3期後半 2027年4月2日開播</h3>
+        <p class="card-summary">第3期前半於12月18日播畢後，官方宣布後半將於2027年4月2日在日本開播。Crunchyroll 為主要海外串流平台，其餘平台尚未全部公布。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/18</span>
+          <div class="card-sources"><a href="https://www.crunchyroll.com/news/latest/2026/12/18/the-apothecary-diaries-season-3-cour-2-anime-premiere-date" target="_blank">Crunchyroll News</a><a href="https://anitrendz.net/news/2026/12/18/the-apothecary-diaries-season-3s-second-cour-begins-on-april-2-2027/" target="_blank">AniTrendz</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag">新番</span>
+        <h3 class="card-title">《七位睡美人》釋出預告與視覺圖，確定2027年4月於 TV Tokyo 播出</h3>
+        <p class="card-summary">電視動畫公開首支預告影片與視覺圖，確認2027年4月播出。能登麻美子配音露西亞並擔任預告旁白。製作為 Studio Gokumi 與 AXsiZ SMASH。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/18</span>
+          <div class="card-sources"><a href="https://www.animenewsnetwork.com/news/2026-12-18/seven-sleeping-beauties-anime-reveals-more-cast-april-2027-debut-in-teaser-trailer/.244978" target="_blank">Anime News Network</a><a href="https://www.crunchyroll.com/news/latest/2026/12/18/seven-sleeping-beauties-anime-april-2027-release-date-teaser-trailer-visual" target="_blank">Crunchyroll News</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag">電影</span>
+        <h3 class="card-title">Crunchyroll 確認新海誠新作《Window between us》將於印度上映</h3>
+        <p class="card-summary">新海誠新作電影發表後，Crunchyroll 在12月18日確認該片也將在印度發行。預定2027年上映，尚未公布確切日期。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/18</span>
+          <div class="card-sources"><a href="https://www.animenewsnetwork.com/news/2026-12-18/crunchyroll-confirms-indian-release-for-makoto-shinkai-window-between-us-anime-film/.244969" target="_blank">Anime News Network</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag">新番</span>
+        <h3 class="card-title">《入魔少年 IruMafia Edition》宣傳影片公開片尾曲</h3>
+        <p class="card-summary">電視動畫《入間同學入魔了！》IruMafia Edition 公開宣傳影片，預告片尾曲為 Billyrrom 演唱的〈Target &amp; Iris〉。</p>
+        <div class="card-footer">
+          <span class="card-time">⏱ 2026/12/18</span>
+          <div class="card-sources"><a href="https://animenewsnetwork.com/news/2026-12-18/welcome-to-demon-school-iruma-kun-irumafia-edition-tv-anime-promo-video-reveals-ending-theme-song/.244979" target="_blank">Anime News Network</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 我的收藏 ========== -->
+  <section class="tab-panel" id="tab-fav">
+    <div class="cards-grid" id="favGrid"></div>
+    <div class="no-result" id="favEmpty">
+      目前尚未收藏任何項目，點擊卡片右上角的 ☆ 即可加入收藏。
+    </div>
+  </section>
+
+</main>
+
+<button class="back-top" id="backTop" title="回到頂端">↑</button>
+
+<footer>
+  <div>資料蒐集時間：2026年12月19日 · 蒐集範圍：12/18（五）00:00 – 12/19（六）08:10</div>
+  <div>本儀表板由 AI 自動蒐集整理，內容僅供參考，請以各原始來源為準。</div>
+  <div>天氣數據僅供趨勢參考，正確資訊請查閱 <a href="https://www.cwa.gov.tw" target="_blank">中央氣象署官網</a>。</div>
+</footer>
+
+<script src="../assets/dashboard.js"></script>
+</body>
+</html>
