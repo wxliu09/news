@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>每日情報儀表板 — 2027/01/02</title>
+  <link rel="stylesheet" href="../assets/dashboard.css">
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="header-top">
+      <div>
+        <div class="header-title">📰 每日情報儀表板</div>
+        <div class="header-subtitle">2027年01月02日（星期六）· 蒐集範圍：1/1（五）00:00 – 1/2（六）08:10</div>
+      </div>
+      <div class="header-actions">
+        <div class="search-wrap">
+          <input type="text" id="searchInput" placeholder="搜尋關鍵字（按 / 快速聚焦）">
+          <button class="clear-btn" id="searchClear" title="清除">✕</button>
+        </div>
+        <button class="icon-btn" id="themeToggle"   title="切換主題">🌙</button>
+        <button class="icon-btn" id="compactToggle" title="緊湊模式">📏</button>
+        <button class="icon-btn" id="fontToggle"    title="放大字體">🔠</button>
+        <button class="icon-btn" id="printBtn"      title="列印 / 匯出 PDF">🖨️</button>
+      </div>
+    </div>
+
+    <nav class="tab-bar">
+      <button class="tab-btn active" data-tab="intl">🌍 國際新聞<span class="tab-badge">0</span></button>
+      <button class="tab-btn"        data-tab="tw">🇹🇼 台灣新聞<span class="tab-badge">0</span></button>
+      <button class="tab-btn"        data-tab="ai">🤖 AI 資訊<span class="tab-badge">0</span></button>
+      <button class="tab-btn"        data-tab="stock">📈 股票市場<span class="tab-badge">0</span></button>
+      <button class="tab-btn"        data-tab="weather">🌤️ 天氣預報<span class="tab-badge">0</span></button>
+      <button class="tab-btn"        data-tab="game">🎮 遊戲情報<span class="tab-badge">0</span></button>
+      <button class="tab-btn"        data-tab="anime">📺 日本動漫<span class="tab-badge">0</span></button>
+      <button class="tab-btn"        data-tab="fav">⭐ 我的收藏<span class="tab-badge">0</span></button>
+    </nav>
+
+    <div class="stats-bar">
+      <span class="stat-item">總計 <strong id="statTotal">0</strong> 則</span>
+      <span class="stat-item">顯示中 <strong id="statVisible">0</strong> 則</span>
+      <span class="stat-item">收藏 <strong id="statFav">0</strong> 則</span>
+      <span class="stat-item">最後更新 <strong id="statUpdated">—</strong></span>
+    </div>
+  </div>
+</header>
+
+<main class="content">
+
+  <!-- ========== 國際新聞 ========== -->
+  <section class="tab-panel active" id="tab-intl">
+    <div class="cards-grid">
+<div class="card">
+  <span class="card-tag">戰爭衝突</span>
+  <h3 class="card-title">川普稱美國以飛彈、空襲與無人機攻擊伊朗，德黑蘭等地傳爆炸</h3>
+  <p class="card-summary">川普表示美國以飛彈、空襲與無人機攻擊伊朗。美媒報導美國與以色列再度襲擊伊朗，德黑蘭等多地傳出爆炸，伊朗國營媒體稱第二大城麥什赫德至少有3起爆炸。Axios 報導以色列曾企圖暗殺伊朗最高領袖，英國則因安全考量暫時撤離駐伊朗外交人員。CNN 稱這是一場為期多日的行動。</p>
+  <div class="card-footer">
+    <span class="card-time">⏱ 2027/01/02 07:49</span>
+    <div class="card-sources"><a href="https://www.cna.com.tw/news/aopl/202701020016.aspx" target="_blank">中央社</a><a href="https://www.cna.com.tw/news/aopl/202701020015.aspx" target="_blank">中央社（德黑蘭爆炸）</a><a href="https://www.cna.com.tw/news/aopl/202701020008.aspx" target="_blank">中央社（麥什赫德爆炸）</a><a href="https://www.cna.com.tw/news/aopl/202701020013.aspx" target="_blank">中央社（Axios）</a><a href="https://www.cna.com.tw/news/aopl/202701020007.aspx" target="_blank">中央社（英國撤離）</a><a href="https://cnn.com/2027/01/01/world/live-news/us-iran-strikes" target="_blank">CNN</a></div>
+  </div>
+</div>
+<div class="card">
+  <span class="card-tag">戰爭衝突</span>
+  <h3 class="card-title">古巴首度帶國際媒體查看空襲現場，稱無人機僅供防禦</h3>
+  <p class="card-summary">古巴首度帶領國際媒體查看遭美國空襲的現場，並稱所擁有的無人機僅供防禦用途。古巴副外長表示，在美國空襲古巴海軍造船廠後，雙方仍有對話空間。</p>
+  <div class="card-footer">
+    <span class="card-time">⏱ 2027/01/02 01:26</span>
+    <div class="card-sources"><a href="https://www.cna.com.tw/news/aopl/202701020002.aspx" target="_blank">中央社</a></div>
+  </div>
+</div>
+<div class="card">
+  <span class="card-tag">科技政策</span>
+  <h3 class="card-title">美眾院候任議長籲暫停先進AI模型開發，直到安全獲保障</h3>
+  <p class="card-summary">美國眾議院候任議長呼籲，在安全獲得保障之前，暫停先進人工智慧模型的開發。</p>
+  <div class="card-footer">
+    <span class="card-time">⏱ 2027/01/02 05:33</span>
+    <div class="card-sources"><a href="https://www.cna.com.tw/news/aopl/202701020006.aspx" target="_blank">中央社</a></div>
+  </div>
+</div>
+<div class="card">
+  <span class="card-tag">災害事故</span>
+  <h3 class="card-title">印控克什米爾雪崩死亡人數增至72人，另有10人失蹤</h3>
+  <p class="card-summary">印度控制的克什米爾發生近40年來最嚴重的雪崩，死亡人數增至72人，另有10人失蹤。當地救災與究責同步進行。</p>
+  <div class="card-footer">
+    <span class="card-time">⏱ 2027/01/02 03:31</span>
+    <div class="card-sources"><a href="https://www.cna.com.tw/news/aopl/202701020004.aspx" target="_blank">中央社</a><a href="https://www.cna.com.tw/news/aopl/202701010227.aspx" target="_blank">中央社（救災究責）</a></div>
+  </div>
+</div>
+<div class="card">
+  <span class="card-tag">社會治安</span>
+  <h3 class="card-title">美國跨年槍擊頻傳，紐約東村卡車爆炸3人受傷</h3>
+  <p class="card-summary">美國跨年慶祝活動期間槍擊事件頻傳，造成多人死傷，馬里蘭州一處購物廣場新年爆發槍擊，1死多傷。紐約曼哈頓東村發生卡車爆炸，至少3人受傷送醫。</p>
+  <div class="card-footer">
+    <span class="card-time">⏱ 2027/01/02 02:29</span>
+    <div class="card-sources"><a href="https://www.cna.com.tw/news/aopl/202701020003.aspx" target="_blank">中央社（跨年槍擊）</a><a href="https://www.cna.com.tw/news/aopl/202701010228.aspx" target="_blank">中央社（馬里蘭槍擊）</a><a href="https://www.cna.com.tw/news/aopl/202701020005.aspx" target="_blank">中央社（曼哈頓卡車爆炸）</a></div>
+  </div>
+</div>
+<div class="card">
+  <span class="card-tag">交通事故</span>
+  <h3 class="card-title">捷藍航空班機降落佛州勞德岱堡機場，前起落架塌陷</h3>
+  <p class="card-summary">一架捷藍航空班機降落在佛羅里達州勞德岱堡機場時，前起落架塌陷。</p>
+  <div class="card-footer">
+    <span class="card-time">⏱ 2027/01/02 07:08</span>
+    <div class="card-sources"><a href="https://www.cna.com.tw/news/aopl/202701020010.aspx" target="_blank">中央社</a></div>
+  </div>
+</div>
+<div class="card">
+  <span class="card-tag">能源貿易</span>
+  <h3 class="card-title">歐盟停止進口俄羅斯液化天然氣，禁令正式生效</h3>
+  <p class="card-summary">歐盟停止進口俄羅斯液化天然氣的禁令於元旦正式生效。</p>
+  <div class="card-footer">
+    <span class="card-time">⏱ 2027/01/01 22:27</span>
+    <div class="card-sources"><a href="https://www.cna.com.tw/news/aopl/202701010225.aspx" target="_blank">中央社</a></div>
+  </div>
+</div>
+<div class="card">
+  <span class="card-tag">公共政策</span>
+  <h3 class="card-title">英國無菸世代禁令生效，2009年後出生者終身禁買菸</h3>
+  <p class="card-summary">英國無菸世代禁令於元旦生效，2009年1月1日以後出生者終身不得購買菸品，開歐洲先河。</p>
+  <div class="card-footer">
+    <span class="card-time">⏱ 2027/01/01 19:20</span>
+    <div class="card-sources"><a href="https://www.cna.com.tw/news/aopl/202701010200.aspx" target="_blank">中央社</a></div>
+  </div>
+</div>
+<div class="card">
+  <span class="card-tag">宗教</span>
+  <h3 class="card-title">教宗良十四世新年彌撒呼籲信眾勿崇拜權力</h3>
+  <p class="card-summary">教宗良十四世主持新年彌撒，在新年文告中呼籲世人追求和平，並勿崇拜權力。</p>
+  <div class="card-footer">
+    <span class="card-time">⏱ 2027/01/01 21:02</span>
+    <div class="card-sources"><a href="https://www.cna.com.tw/news/aopl/202701010216.aspx" target="_blank">中央社</a></div>
+  </div>
+</div>
+<div class="card">
+  <span class="card-tag">天氣災害</span>
+  <h3 class="card-title">日本新年假期暴雪強風，逾百航班取消</h3>
+  <p class="card-summary">日本新年假期遇上暴雪與強風，逾百個航班取消，北陸單日降雪量恐達100公分。</p>
+  <div class="card-footer">
+    <span class="card-time">⏱ 2027/01/01 22:01</span>
+    <div class="card-sources"><a href="https://www.cna.com.tw/news/aopl/202701010219.aspx" target="_blank">中央社</a></div>
+  </div>
+</div>
+    </div>
+  </section>
+
+  <!-- ========== 台灣新聞 ========== -->
+  <section class="tab-panel" id="tab-tw">
+    <div class="cards-grid">
+<div class="card">
+  <span class="card-tag">政治</span>
+  <h3 class="card-title">賴總統發表2027新年談話　提國家發展六大方向</h3>
+  <p class="card-summary">總統賴清德於元旦發表新年談話，提出今年國家發展六大方向，並提到今年是台積電成立40週年。他重申兩岸互不隸屬，呼籲雙方共同維持和平現狀。國民黨則呼籲回到九二共識、兩岸對話，務實避戰。</p>
+  <div class="card-footer">
+    <span class="card-time">⏱ 2027/01/01 15:14</span>
+    <div class="card-sources"><a href="https://www.cna.com.tw/news/acn/202701010145.aspx" target="_blank">中央社（學者看新年談話）</a><a href="https://www.cna.com.tw/news/aipl/202701010202.aspx" target="_blank">中央社（藍營回應）</a><a href="https://www.cna.com.tw/news/aipl/202701010147.aspx" target="_blank">中央社（黨政人士）</a></div>
+  </div>
+</div>
+<div class="card">
+  <span class="card-tag">兩岸／外交</span>
+  <h3 class="card-title">歐盟關切中國侵擾台灣東部海域　吳釗燮：理應被點名譴責</h3>
+  <p class="card-summary">歐盟表示反對片面改變台海現狀，並指中國近期活動恐危及區域穩定。外交部長吳釗燮回應，中國侵擾台灣東部海域的行為理應被點名譴責。</p>
+  <div class="card-footer">
+    <span class="card-time">⏱ 2027/01/01 19:42</span>
+    <div class="card-sources"><a href="https://www.cna.com.tw/news/aipl/202701010205.aspx" target="_blank">中央社（歐盟表態）</a><a href="https://www.cna.com.tw/news/aipl/202701010209.aspx" target="_blank">中央社（吳釗燮回應）</a></div>
+  </div>
+</div>
+<div class="card">
+  <span class="card-tag">國防／台美</span>
+  <h3 class="card-title">川普簽署豪豬法案與NASA授權法案　蕭副總統：助台灣更有效率取得防衛裝備</h3>
+  <p class="card-summary">副總統蕭美琴表示，豪豬法案有助台灣更有效率取得防衛裝備。外交部指出，NASA授權法案將具體深化台美太空合作。</p>
+  <div class="card-footer">
+    <span class="card-time">⏱ 2027/01/01 14:47</span>
+    <div class="card-sources"><a href="https://www.cna.com.tw/news/aipl/202701010138.aspx" target="_blank">中央社（NASA授權法案）</a><a href="https://www.cna.com.tw/news/aipl/202701010167.aspx" target="_blank">中央社（蕭副總統）</a></div>
+  </div>
+</div>
+<div class="card">
+  <span class="card-tag">政治／補選</span>
+  <h3 class="card-title">林宜瑾涉助理費案請辭立委　補選佈局展開</h3>
+  <p class="card-summary">林宜瑾涉助理費案請辭立委，民眾黨主席黃國昌將與許忠信商討補選佈局。嘉義縣市藍營建請黨中央由黃敏惠、吳品叡參選補選，彰化則由魏平政民調領先，待國民黨中央定奪。</p>
+  <div class="card-footer">
+    <span class="card-time">⏱ 2027/01/01 14:38</span>
+    <div class="card-sources"><a href="https://www.cna.com.tw/news/aipl/202701010133.aspx" target="_blank">中央社（林宜瑾請辭）</a><a href="https://www.cna.com.tw/news/aipl/202701010151.aspx" target="_blank">中央社（嘉義補選）</a><a href="https://www.cna.com.tw/news/aloc/202701010140.aspx" target="_blank">中央社（彰化補選）</a></div>
+  </div>
+</div>
+<div class="card">
+  <span class="card-tag">國防</span>
+  <h3 class="card-title">台船拚海鯤號交艦　賴總統邀民眾鼓掌打氣</h3>
+  <p class="card-summary">台船正朝海鯤號交艦目標努力，賴總統邀請民眾鼓掌打氣。國防部長顧立雄另致祭宜陽艦殉職士官長張倍宙，並慰問家屬。</p>
+  <div class="card-footer">
+    <span class="card-time">⏱ 2027/01/01 14:43</span>
+    <div class="card-sources"><a href="https://www.cna.com.tw/news/aipl/202701010135.aspx" target="_blank">中央社（海鯤號）</a><a href="https://www.cna.com.tw/news/aipl/202701010214.aspx" target="_blank">中央社（顧立雄致祭）</a></div>
+  </div>
+</div>
+<div class="card">
+  <span class="card-tag">能源</span>
+  <h3 class="card-title">總統指示研究水庫光電板遷移　經濟部研議移至更合適場域</h3>
+  <p class="card-summary">總統指示研究遷移水庫光電板，經濟部表示正研議移至更合適的場域。高雄市政府表示配合中央依法辦理，立委陳亭妃樂觀其成。</p>
+  <div class="card-footer">
+    <span class="card-time">⏱ 2027/01/01 16:05</span>
+    <div class="card-sources"><a href="https://www.cna.com.tw/news/aloc/202701010155.aspx" target="_blank">中央社（陳亭妃）</a><a href="https://www.cna.com.tw/news/afe/202701010192.aspx" target="_blank">中央社（經濟部）</a><a href="https://www.cna.com.tw/news/aloc/202701010188.aspx" target="_blank">中央社（高雄）</a></div>
+  </div>
+</div>
+<div class="card">
+  <span class="card-tag">民生政策</span>
+  <h3 class="card-title">元旦起禁廚餘養豬新制上路　聯合稽查揪3家違規</h3>
+  <p class="card-summary">禁止以廚餘養豬的新制於元旦起實施，首日聯合稽查發現3家違規。台中市查獲2間豬場違規，各罰50萬元。環境部表示，廚餘機補助作業細節將於1月下旬公布。</p>
+  <div class="card-footer">
+    <span class="card-time">⏱ 2027/01/01 21:43</span>
+    <div class="card-sources"><a href="https://www.cna.com.tw/news/ahel/202701010218.aspx" target="_blank">中央社（聯合稽查）</a><a href="https://www.cna.com.tw/news/aloc/202701010206.aspx" target="_blank">中央社（台中查獲）</a><a href="https://www.cna.com.tw/news/ahel/202701010166.aspx" target="_blank">中央社（廚餘機補助）</a></div>
+  </div>
+</div>
+<div class="card">
+  <span class="card-tag">醫療</span>
+  <h3 class="card-title">衛福部挹注102.6億元　調升全國醫師診察費</h3>
+  <p class="card-summary">衛福部投入102.6億元，調升全國醫師診察費。公費加強型流感疫苗也將自1月5日起放寬接種資格，專家呼籲長者接種。</p>
+  <div class="card-footer">
+    <span class="card-time">⏱ 2027/01/01 15:56</span>
+    <div class="card-sources"><a href="https://www.cna.com.tw/news/ahel/202701010154.aspx" target="_blank">中央社（診察費）</a><a href="https://www.cna.com.tw/news/ahel/202701010142.aspx" target="_blank">中央社（流感疫苗）</a></div>
+  </div>
+</div>
+<div class="card">
+  <span class="card-tag">天氣</span>
+  <h3 class="card-title">升級強烈大陸冷氣團　低溫探10度以下</h3>
+  <p class="card-summary">強烈大陸冷氣團來襲，預報1月2日至3日清晨低溫將探10度以下。</p>
+  <div class="card-footer">
+    <span class="card-time">⏱ 2027/01/01 17:23</span>
+    <div class="card-sources"><a href="https://www.cna.com.tw/news/ahel/202701010176.aspx" target="_blank">中央社</a></div>
+  </div>
+</div>
+<div class="card">
+  <span class="card-tag">社會</span>
+  <h3 class="card-title">總統府元旦大開放　入府參觀逾1.5萬人創歷年新高</h3>
+  <p class="card-summary">總統府元旦大開放，入府參觀民眾逾1.5萬人，創歷年新高。元旦連假第2天國道16路段易壅塞，國5北向恐塞至深夜。</p>
+  <div class="card-footer">
+    <span class="card-time">⏱ 2027/01/01 16:18</span>
+    <div class="card-sources"><a href="https://www.cna.com.tw/news/aipl/202701010156.aspx" target="_blank">中央社（總統府開放）</a><a href="https://www.cna.com.tw/news/ahel/202701010199.aspx" target="_blank">中央社（國道車潮）</a></div>
+  </div>
+</div>
+    </div>
+  </section>
+
+  <!-- ========== AI 資訊 ========== -->
+  <section class="tab-panel" id="tab-ai">
+
+    <!-- AI 頁籤內部子頁籤列 -->
+    <div class="inner-tab-bar">
+      <button class="inner-tab-btn active" data-inner-tab="ai-general">🤖 AI 產業動態<span class="inner-tab-badge">0</span></button>
+      <button class="inner-tab-btn"        data-inner-tab="ai-claude">🟣 Anthropic Claude<span class="inner-tab-badge">0</span></button>
+    </div>
+
+    <!-- 子頁面：AI 產業動態（一般 AI 新聞） -->
+    <div class="inner-tab-panel active" id="inner-tab-ai-general">
+      <div class="cards-grid">
+<div class="card">
+  <span class="card-tag">政策法規</span>
+  <h3 class="card-title">紐約州 RAISE Act 正式生效，大型 AI 開發商須 72 小時內通報重大安全事件</h3>
+  <p class="card-summary">紐約州 RAISE Act 於 1 月 1 日生效，適用 OpenAI、Google、Meta、Microsoft 等主要 AI 開發商。開發商發現嚴重安全事件後，須在三天內通報州政府 DIGIT 辦公室，期限比加州的 15 天更嚴格。伊利諾州類似法律同日生效。</p>
+  <div class="card-footer">
+    <span class="card-time">⏱ 2027/01/01 19:00</span>
+    <div class="card-sources"><a href="https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html" target="_blank">CNBC</a></div>
+  </div>
+</div>
+<div class="card">
+  <span class="card-tag">社群與演算法</span>
+  <h3 class="card-title">Threads、Instagram、TikTok、Bluesky 已提供使用者自訂演算法工具</h3>
+  <p class="card-summary">TechCrunch 整理各平台讓使用者掌控推薦內容的功能，包括私人主題偏好、可調整的主題滑桿、關鍵字過濾與自訂動態消息，並逐一說明操作方式。</p>
+  <div class="card-footer">
+    <span class="card-time">⏱ 2027/01/02 02:00</span>
+    <div class="card-sources"><a href="https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/" target="_blank">TechCrunch</a></div>
+  </div>
+</div>
+      </div>
+    </div>
+
+    <!-- 子頁面：Anthropic Claude 專欄 -->
+    <div class="inner-tab-panel" id="inner-tab-ai-claude">
+      <div class="claude-spotlight">
+        <div class="claude-header">
+          <div class="claude-logo">🟣</div>
+          <div class="claude-header-text">
+            <div class="claude-brand">Anthropic Claude</div>
+            <div class="claude-tagline">Claude 系列最新動態 · 模型發布 · 功能更新 · 研究進展 · API 變更</div>
+          </div>
+        </div>
+      </div>
+      <div class="cards-grid">
+<div class="card">
+  <span class="card-tag">隱私</span>
+  <h3 class="card-title">Anthropic 承認將 Claude 對話、專案與 Artifact 標題傳給詐欺防範廠商 Sift 逾兩年</h3>
+  <p class="card-summary">The Hacker News 報導，Anthropic 揭露曾無意間把聊天、專案與 Artifact 的標題（部分情況含行動裝置位置資料）傳給詐欺防範廠商 Sift，長達兩年以上。標題有時含完整提示文字，但完整對話未外流。Anthropic 表示正在修正、與 Sift 協調刪除資料，並稽核其他供應商。</p>
+  <div class="card-footer">
+    <span class="card-time">⏱ 2027/01/01</span>
+    <div class="card-sources"><a href="https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html" target="_blank">The Hacker News</a></div>
+  </div>
+</div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ========== 股票市場 ========== -->
+  <section class="tab-panel" id="tab-stock">
+    <div class="section-title">主要指數</div>
+    <div class="index-grid">
+<div class="index-card">
+  <div class="index-name">S&amp;P 500</div>
+  <div class="index-value">7,265.61</div>
+  <div class="index-change down">▼ -0.90%</div>
+  <div class="index-date">12/31 收盤</div>
+</div>
+<div class="index-card">
+  <div class="index-name">Dow Jones</div>
+  <div class="index-value">49,520.78</div>
+  <div class="index-change down">▼ -0.88%</div>
+  <div class="index-date">12/31 收盤</div>
+</div>
+<div class="index-card">
+  <div class="index-name">Nasdaq</div>
+  <div class="index-value">24,493.17</div>
+  <div class="index-change down">▼ -0.96%</div>
+  <div class="index-date">12/31 收盤</div>
+</div>
+<div class="index-card">
+  <div class="index-name">台股加權指數</div>
+  <div class="index-value">38,835.27</div>
+  <div class="index-change down">▼ -0.62%</div>
+  <div class="index-date">12/31 收盤</div>
+</div>
+<div class="index-card">
+  <div class="index-name">WTI 原油</div>
+  <div class="index-value">$80.87</div>
+  <div class="index-change up">▲ +5.9%</div>
+  <div class="index-date">12/31 收盤</div>
+</div>
+    </div>
+
+    <div class="section-title">市場要聞</div>
+    <div class="cards-grid">
+<div class="card">
+  <span class="card-tag">近期無重大更新</span>
+  <h3 class="card-title">1/1（五）00:00 – 1/2（六）08:10 期間無可驗證的股市要聞</h3>
+  <p class="card-summary">1/1 元旦台股、美股休市，指數為 12/31 收盤；未找到發布時間確定晚於 2027-01-01 00:00 的市場要聞，依規則不以舊聞充數。</p>
+</div>
+    </div>
+  </section>
+
+  <!-- ========== 天氣預報 ========== -->
+  <section class="tab-panel" id="tab-weather">
+    <div class="weather-section">
+      <div class="weather-city-title">🏙️ 台北市 — 未來 7 天預報</div>
+      <div class="weather-grid">
+<div class="weather-card">
+  <div class="weather-date">1/2（六）</div>
+  <div class="weather-icon">🌦️</div>
+  <div class="weather-temps"><span class="temp-high">19°</span> / <span class="temp-low">14°</span></div>
+  <div class="weather-rain">🌧 50%</div>
+  <div class="weather-note">趨勢參考</div>
+</div>
+<div class="weather-card">
+  <div class="weather-date">1/3（日）</div>
+  <div class="weather-icon">🌦️</div>
+  <div class="weather-temps"><span class="temp-high">19°</span> / <span class="temp-low">14°</span></div>
+  <div class="weather-rain">🌧 50%</div>
+  <div class="weather-note">趨勢參考</div>
+</div>
+<div class="weather-card">
+  <div class="weather-date">1/4（一）</div>
+  <div class="weather-icon">☁️</div>
+  <div class="weather-temps"><span class="temp-high">18°</span> / <span class="temp-low">14°</span></div>
+  <div class="weather-rain">🌧 50%</div>
+  <div class="weather-note">趨勢參考</div>
+</div>
+<div class="weather-card">
+  <div class="weather-date">1/5（二）</div>
+  <div class="weather-icon">☁️</div>
+  <div class="weather-temps"><span class="temp-high">18°</span> / <span class="temp-low">13°</span></div>
+  <div class="weather-rain">🌧 40%</div>
+  <div class="weather-note">趨勢參考</div>
+</div>
+<div class="weather-card">
+  <div class="weather-date">1/6（三）</div>
+  <div class="weather-icon">☁️</div>
+  <div class="weather-temps"><span class="temp-high">18°</span> / <span class="temp-low">13°</span></div>
+  <div class="weather-rain">🌧 40%</div>
+  <div class="weather-note">趨勢參考</div>
+</div>
+<div class="weather-card">
+  <div class="weather-date">1/7（四）</div>
+  <div class="weather-icon">🌦️</div>
+  <div class="weather-temps"><span class="temp-high">18°</span> / <span class="temp-low">13°</span></div>
+  <div class="weather-rain">🌧 40%</div>
+  <div class="weather-note">趨勢參考</div>
+</div>
+<div class="weather-card">
+  <div class="weather-date">1/8（五）</div>
+  <div class="weather-icon">☁️</div>
+  <div class="weather-temps"><span class="temp-high">18°</span> / <span class="temp-low">13°</span></div>
+  <div class="weather-rain">🌧 40%</div>
+  <div class="weather-note">趨勢參考</div>
+</div>
+      </div>
+    </div>
+    <div class="weather-section">
+      <div class="weather-city-title">🏝️ 連江縣（馬祖）— 未來 7 天預報</div>
+      <div class="weather-grid">
+<div class="weather-card">
+  <div class="weather-date">1/2（六）</div>
+  <div class="weather-icon">☁️</div>
+  <div class="weather-temps"><span class="temp-high">14°</span> / <span class="temp-low">10°</span></div>
+  <div class="weather-rain">🌧 40%</div>
+  <div class="weather-note">趨勢參考；偏北風 6 級</div>
+</div>
+<div class="weather-card">
+  <div class="weather-date">1/3（日）</div>
+  <div class="weather-icon">☁️</div>
+  <div class="weather-temps"><span class="temp-high">14°</span> / <span class="temp-low">10°</span></div>
+  <div class="weather-rain">🌧 40%</div>
+  <div class="weather-note">趨勢參考；偏北風 6 級</div>
+</div>
+<div class="weather-card">
+  <div class="weather-date">1/4（一）</div>
+  <div class="weather-icon">☁️</div>
+  <div class="weather-temps"><span class="temp-high">13°</span> / <span class="temp-low">10°</span></div>
+  <div class="weather-rain">🌧 40%</div>
+  <div class="weather-note">趨勢參考；偏北風 6 級</div>
+</div>
+<div class="weather-card">
+  <div class="weather-date">1/5（二）</div>
+  <div class="weather-icon">☁️</div>
+  <div class="weather-temps"><span class="temp-high">13°</span> / <span class="temp-low">9°</span></div>
+  <div class="weather-rain">🌧 30%</div>
+  <div class="weather-note">趨勢參考；偏北風 5-6 級</div>
+</div>
+<div class="weather-card">
+  <div class="weather-date">1/6（三）</div>
+  <div class="weather-icon">☁️</div>
+  <div class="weather-temps"><span class="temp-high">13°</span> / <span class="temp-low">9°</span></div>
+  <div class="weather-rain">🌧 30%</div>
+  <div class="weather-note">趨勢參考；偏北風 5-6 級</div>
+</div>
+<div class="weather-card">
+  <div class="weather-date">1/7（四）</div>
+  <div class="weather-icon">☁️</div>
+  <div class="weather-temps"><span class="temp-high">13°</span> / <span class="temp-low">9°</span></div>
+  <div class="weather-rain">🌧 30%</div>
+  <div class="weather-note">趨勢參考；偏北風 5-6 級</div>
+</div>
+<div class="weather-card">
+  <div class="weather-date">1/8（五）</div>
+  <div class="weather-icon">☁️</div>
+  <div class="weather-temps"><span class="temp-high">13°</span> / <span class="temp-low">9°</span></div>
+  <div class="weather-rain">🌧 30%</div>
+  <div class="weather-note">趨勢參考；偏北風 5-6 級</div>
+</div>
+      </div>
+    </div>
+
+    <div class="weather-disclaimer">
+      ⚠️ 天氣預報為趨勢性資訊，精確數值請以
+      <a href="https://www.cwa.gov.tw" target="_blank">中央氣象署官網</a> 為準。
+    </div>
+  </section>
+
+  <!-- ========== 遊戲情報 ========== -->
+  <section class="tab-panel" id="tab-game">
+    <div class="cards-grid">
+<div class="card">
+  <span class="card-tag">銷量榜單</span>
+  <h3 class="card-title">Famitsu 公布 2026 年日本實體遊戲銷量榜，《朋友收集 夢想生活》以約 171 萬套奪冠</h3>
+  <p class="card-summary">Famitsu 公布 2026 年日本實體遊戲年度銷量排行，《朋友收集 夢想生活》以 1,712,215 套居首，第 2、3 名為《節奏天國 奇蹟之星》與《Pokémon Pokopia》，前三名皆為任天堂作品。《GTA6》以約 26 萬套排第 8。</p>
+  <div class="card-footer">
+    <span class="card-time">⏱ 2027/01/02 03:15</span>
+    <div class="card-sources"><a href="https://mtgamer.com/consoles-pc/famitsu-japan-2026-physical-sales-ranking/1662" target="_blank">mtgamer</a></div>
+  </div>
+</div>
+<div class="card">
+  <span class="card-tag">傳聞</span>
+  <h3 class="card-title">爆料者稱《惡靈古堡》2027 年將有大型跨界連動，卡普空尚未證實</h3>
+  <p class="card-summary">ETtoday 遊戲雲報導，爆料者 Millie A 表示《惡靈古堡》系列 2027 年「絕對會」有大型跨界連動，但未透露合作對象，卡普空也未證實。文中另提到《惡靈古堡 requiem》DLC「Spencer&#x27;s Response」已確認於 2027 年 3 月 19 日推出。此為爆料消息，請審慎看待。</p>
+  <div class="card-footer">
+    <span class="card-time">⏱ 2027/01/02 01:08</span>
+    <div class="card-sources"><a href="https://game.ettoday.net/article/3296900.htm" target="_blank">ETtoday 遊戲雲</a></div>
+  </div>
+</div>
+<div class="card">
+  <span class="card-tag">免費遊戲</span>
+  <h3 class="card-title">Epic 商店限時免費送《Payday 3》，1 月 7 日前領取可永久保留</h3>
+  <p class="card-summary">Epic Games Store 推出《Payday 3》基礎版限時免費領取（僅限 PC），截止時間為 2027 年 1 月 7 日 11 AM ET（約台灣時間 1 月 8 日 0:00），目前未宣布主機版免費。</p>
+  <div class="card-footer">
+    <span class="card-time">⏱ 2027/01/01</span>
+    <div class="card-sources"><a href="https://www.gamingbible.com/news/platform/pc/payday-3-epic-games-store-free-game-740792-20270101" target="_blank">GamingBible</a><a href="https://www.techtimes.com/articles/333242/20270101/payday-3-goes-free-epic-every-heist-offline-mode-stays-shelved.htm" target="_blank">Tech Times</a><a href="https://www.forbes.com/sites/brianmazique/2027/01/01/steam-has-4-new-free-games-and-epic-is-giving-away-a-30-shooter-you-can-keep-forever/" target="_blank">Forbes</a></div>
+  </div>
+</div>
+    </div>
+  </section>
+
+  <!-- ========== 日本動漫 ========== -->
+  <section class="tab-panel" id="tab-anime">
+    <div class="cards-grid">
+<div class="card">
+  <span class="card-tag">新番情報</span>
+  <h3 class="card-title">ANN 公開 2027 冬季動畫新番預覽指南</h3>
+  <p class="card-summary">Anime News Network 編輯團隊於 1 月 1 日公開「2027 冬季動畫預覽指南」，評論員會在新番播出後陸續補上各作品的觀後印象。</p>
+  <div class="card-footer">
+    <span class="card-time">⏱ 2027/01/01</span>
+    <div class="card-sources"><a href="https://www.animenewsnetwork.com/preview-guide/2027/winter/.244827" target="_blank">Anime News Network</a></div>
+  </div>
+</div>
+<div class="card">
+  <span class="card-tag">續作動態</span>
+  <h3 class="card-title">《無職轉生》第3季第2クール公開 2027 年 7 月播出，釋出奧爾斯帝預告視覺圖</h3>
+  <p class="card-summary">《無職轉生》第3季第2クール確定 2027 年 7 月開播（尚未公布確切日期），並於元旦釋出龍神奧爾斯帝預告視覺圖。第2クール將描繪魯迪烏斯與奧爾斯帝對決的劇情。由 Studio Bind 製作。</p>
+  <div class="card-footer">
+    <span class="card-time">⏱ 2027/01/01</span>
+    <div class="card-sources"><a href="https://animecorner.me/mushoku-tensei-season-3-cour-2-reveals-july-2027-premiere-and-orsted-teaser-visual/" target="_blank">Anime Corner</a></div>
+  </div>
+</div>
+<div class="card">
+  <span class="card-tag">續作動態</span>
+  <h3 class="card-title">《萬能職者的單人隊伍》第2季公開 2027 年 7 月播出與預告視覺圖</h3>
+  <p class="card-summary">第2季確定 2027 年 7 月播出，並公開以奧爾洪與「劍姬」風香為主角的預告視覺圖。新篇章中奧爾洪將參加祭典武術大會，並與把他逐出勇者隊伍的青梅竹馬奧利佛交手。</p>
+  <div class="card-footer">
+    <span class="card-time">⏱ 2027/01/01</span>
+    <div class="card-sources"><a href="https://animecorner.me/jack-of-all-trades-party-of-none-season-2-reveals-july-2027-premiere-and-teaser-visual/" target="_blank">Anime Corner</a></div>
+  </div>
+</div>
+<div class="card">
+  <span class="card-tag">新作情報</span>
+  <h3 class="card-title">《五等分的新娘》宣布 2027 年推出新手遊，並公開漫畫 10 週年視覺圖</h3>
+  <p class="card-summary">enish 於 1/1 宣布《五等分的新娘 Quintet Memorial》將於 2027 年登陸 PC、iOS、Android，類型、價格與日期未公布。作品同日開設漫畫 10 週年官網並公開新標誌與主視覺圖，5/8、5/9 將在東京舉辦兩日活動。</p>
+  <div class="card-footer">
+    <span class="card-time">⏱ 2027/01/01</span>
+    <div class="card-sources"><a href="https://animecorner.me/the-quintessential-quintuplets-quintet-memorial-game-2027/" target="_blank">Anime Corner</a></div>
+  </div>
+</div>
+<div class="card">
+  <span class="card-tag">冬季新番</span>
+  <h3 class="card-title">《BanG Dream! MyGO!!!!! // Ave Mujica》動畫公開第4支倒數影片（長崎爽世）</h3>
+  <p class="card-summary">續篇動畫公開第4支倒數影片，主角為長崎爽世，將於 2027 年 1 月 8 日播出。MyGO!!!!! 將演唱本季片頭曲之一〈Mean〉。</p>
+  <div class="card-footer">
+    <span class="card-time">⏱ 2027/01/01</span>
+    <div class="card-sources"><a href="https://animecorner.me/bang-dream-mygo-ave-mujica-anime-reveals-soyo-nagasaki-countdown-video/" target="_blank">Anime Corner</a></div>
+  </div>
+</div>
+<div class="card">
+  <span class="card-tag">春季新番</span>
+  <h3 class="card-title">《大家的偶像有個祕密》公開新視覺圖與第二首片尾曲預告</h3>
+  <p class="card-summary">動畫公開劇中偶像團體 Indigo Impulse 的舞台新視覺圖，並釋出片尾曲〈promise〉90 秒預告。預定 2027 年 4 月開播，由 Studio Gekko 製作。</p>
+  <div class="card-footer">
+    <span class="card-time">⏱ 2027/01/01</span>
+    <div class="card-sources"><a href="https://animecorner.me/everyones-darling-has-a-secret-reveals-new-visual-second-ending-theme-song/" target="_blank">Anime Corner</a></div>
+  </div>
+</div>
+<div class="card">
+  <span class="card-tag">聲優動態</span>
+  <h3 class="card-title">聲優榎木淳彌宣布與東京電視台主播竹崎由佳結婚</h3>
+  <p class="card-summary">《咒術迴戰》虎杖悠仁的配音員榎木淳彌於 1/1 透過官方 X 宣布與東京電視台主播竹崎由佳結婚。</p>
+  <div class="card-footer">
+    <span class="card-time">⏱ 2027/01/01</span>
+    <div class="card-sources"><a href="https://animecorner.me/voice-actor-junya-enoki-announces-marriage-to-tv-tokyo-announcer-yuka-takezaki/" target="_blank">Anime Corner</a></div>
+  </div>
+</div>
+    </div>
+  </section>
+
+  <!-- ========== 我的收藏 ========== -->
+  <section class="tab-panel" id="tab-fav">
+    <div class="cards-grid" id="favGrid"></div>
+    <div class="no-result" id="favEmpty">
+      目前尚未收藏任何項目，點擊卡片右上角的 ☆ 即可加入收藏。
+    </div>
+  </section>
+
+</main>
+
+<button class="back-top" id="backTop" title="回到頂端">↑</button>
+
+<footer>
+  <div>資料蒐集時間：2027年01月02日 · 蒐集範圍：1/1（五）00:00 – 1/2（六）08:10</div>
+  <div>本儀表板由 AI 自動蒐集整理，內容僅供參考，請以各原始來源為準。</div>
+  <div>天氣數據僅供趨勢參考，正確資訊請查閱 <a href="https://www.cwa.gov.tw" target="_blank">中央氣象署官網</a>。</div>
+</footer>
+
+<script src="../assets/dashboard.js"></script>
+</body>
+</html>
